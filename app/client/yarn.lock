@@ -13932,7 +13932,7 @@ __metadata:
     react-device-detect: ^2.2.2
     react-dnd: ^14.0.5
     react-dnd-html5-backend: ^14.1.0
-    react-documents: ^1.0.4
+    react-documents: ^3.0.2
     react-dom: ^17.0.2
     react-full-screen: ^1.1.0
     react-google-recaptcha: ^2.1.0
@@ -17941,6 +17941,13 @@ __metadata:
   dependencies:
     esutils: ^2.0.2
   checksum: fd7673ca77fe26cd5cba38d816bc72d641f500f1f9b25b83e8ce28827fe2da7ad583a8da26ab6af85f834138cf8dae9f69b0cd6ab925f52ddab1754db44d99ce
+  languageName: node
+  linkType: hard
+
+"docviewhelper@npm:0.2.2":
+  version: 0.2.2
+  resolution: "docviewhelper@npm:0.2.2"
+  checksum: 382bae543948fc1f9d5ca4c593d66c930fe33606c85bcd9cb1f8c3908a0d4156e29b1d40cb629fdf71f6d8102712e8cc6c8270f1e8d5673cc80fb4d0c6abc1fd
   languageName: node
   linkType: hard
 
@@ -29826,13 +29833,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-documents@npm:^1.0.4":
-  version: 1.0.4
-  resolution: "react-documents@npm:1.0.4"
+"react-documents@npm:^3.0.2":
+  version: 3.0.2
+  resolution: "react-documents@npm:3.0.2"
+  dependencies:
+    docviewhelper: 0.2.2
   peerDependencies:
-    react: ">=16.8.0"
-    react-dom: ">=16.8.0"
-  checksum: a93f5b1ce2d52052ede2036704a4b3dfcd84805b4f034b793f15364612db0ec2682e00b3d9caa9e7ff152af3f3bc115d7118890552fd1ada754187eedd4ae70a
+    react: ">=17.0.0"
+    react-dom: ">=17.0.0"
+  checksum: 5ee07c820f25b2045ac539ce277c50c6c4566932c2511cdab4bb19a3f2b52f4a9d8b53b9da19b61e0179ca4aa661798ee276880360dd7fb05b3bff38f15d095b
   languageName: node
   linkType: hard
 
